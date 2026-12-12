@@ -19,7 +19,7 @@
                         <th>Median</th>
                     </tr>
 
-                    <xsl:for-each select="ergebnisse/gruppe">
+                    <xsl:for-each select="//gruppe">
                         <tr>
                             <td><xsl:value-of select="@name"/></td>
                             <td><xsl:value-of select="n"/></td>

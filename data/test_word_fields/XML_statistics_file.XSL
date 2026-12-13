@@ -33,15 +33,15 @@
                         <th>Median</th>
                     </tr>
 
-                    <xsl:for-each select="//gruppe">
-                        <tr>
-                            <td><xsl:value-of select="@name"/></td>
-                            <td><xsl:value-of select="n"/></td>
-                            <td><xsl:value-of select="mean"/></td>
-                            <td><xsl:value-of select="sd"/></td>
-                            <td><xsl:value-of select="median"/></td>
-                        </tr>
-                    </xsl:for-each>
+<xsl:for-each select="//*[local-name()='gruppe']">
+    <tr>
+        <td><xsl:value-of select="@name"/></td>
+        <td><xsl:value-of select="*[local-name()='n']"/></td>
+        <td><xsl:value-of select="*[local-name()='mean']"/></td>
+        <td><xsl:value-of select="*[local-name()='sd']"/></td>
+        <td><xsl:value-of select="*[local-name()='median']"/></td>
+    </tr>
+</xsl:for-each>
 
                 </table>
             </body>

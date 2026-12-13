@@ -7,6 +7,20 @@
     <xsl:template match="/">
         <html>
             <body>
+			<p>
+    Wurzelelement:
+    <xsl:value-of select="name(/*)"/>
+</p>
+
+<p>
+    Anzahl Gruppen:
+    <xsl:value-of select="count(//gruppe)"/>
+</p>
+
+<p>
+    XML-Inhalt:
+    <xsl:value-of select="/"/>
+</p>
                 <table style="border-collapse:collapse;
                               font-family:Arial;
                               font-size:10pt;"
